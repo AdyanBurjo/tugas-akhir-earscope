@@ -45,4 +45,12 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+    public function doctor()
+    {
+        return $this->hasOne(Doctor::class);
+    }
+    public function patient()
+    {
+        return $this->hasOne(Patient::class);
+    }
 }
